@@ -1,0 +1,14 @@
+## Interface: 120107
+## Title: Bonus Roll Browser
+## Notes: Check which items you can still bonus roll from current-season raids and dungeons
+## Author: Harrek
+## Version: 1.0
+## SavedVariables: BonusRollBrowserDB
+## IconTexture: 7658128
+## LoadSavedVariablesFirst: 1
+
+init.lua
+data.lua
+core.lua
+ui.lua
+main.lua
